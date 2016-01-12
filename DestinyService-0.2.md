@@ -6,7 +6,7 @@
 
 ### Get a MembershipId for a player's user name
 
-    var membershipId = await service.GetMembershipIdByDisplayName(MembershipType.Xbox, userName);
+    var membershipId = await service.GetMembershipId(MembershipType.Xbox, userName);
 
 ### Get a player's account information
 
